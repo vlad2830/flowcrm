@@ -1,0 +1,66 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
+  --font-sans: "Segoe UI", system-ui, sans-serif;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--foreground);
+  --color-popover: var(--card);
+  --color-popover-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--muted);
+  --color-secondary-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--border);
+  --color-ring: var(--ring);
+}
+
+:root {
+  --background: #f7f8fb;
+  --foreground: #182133;
+  --card: #ffffff;
+  --primary: #2e52be;
+  --primary-foreground: #ffffff;
+  --muted: #f0f2f6;
+  --muted-foreground: #556278;
+  --accent: #eaf0ff;
+  --accent-foreground: #27479e;
+  --destructive: #b91c1c;
+  --border: #e1e6ef;
+  --ring: #526dc9;
+}
+
+.dark {
+  --background: #101520;
+  --foreground: #edf1fa;
+  --card: #171e2b;
+  --primary: #a9bbff;
+  --primary-foreground: #101a36;
+  --muted: #20293a;
+  --muted-foreground: #a6b1c6;
+  --accent: #243457;
+  --accent-foreground: #bed0ff;
+  --destructive: #fca5a5;
+  --border: #2d374a;
+  --ring: #a9bbff;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background font-sans text-foreground antialiased;
+  }
+}

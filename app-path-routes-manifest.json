@@ -1,0 +1,11 @@
+{
+  "/(workspace)/contacts/page": "/contacts",
+  "/(workspace)/dashboard/page": "/dashboard",
+  "/(workspace)/deals/page": "/deals",
+  "/(workspace)/settings/page": "/settings",
+  "/(workspace)/tasks/page": "/tasks",
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/favicon.ico/route": "/favicon.ico",
+  "/page": "/"
+}

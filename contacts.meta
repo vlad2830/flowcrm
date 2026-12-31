@@ -1,0 +1,38 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(workspace)/layout,_N_T_/(workspace)/contacts/layout,_N_T_/(workspace)/contacts/page,_N_T_/contacts"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/!KHdvcmtzcGFjZSk/contacts/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 96,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/36d2e02f3229aaedc1336f8c4467b781f366de83b340a6b1832c8f38a6970da7/$/contacts",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(workspace)/contacts/page"
+    },
+    "isFallback": false
+  }
+}

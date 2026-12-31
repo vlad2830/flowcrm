@@ -1,0 +1,38 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(workspace)/layout,_N_T_/(workspace)/deals/layout,_N_T_/(workspace)/deals/page,_N_T_/deals"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/!KHdvcmtzcGFjZSk/deals/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 96,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/64cc7a835de3de578fccc6e5478884ac7b4d2ca80be69244f204ac026117244a/$/deals",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(workspace)/deals/page"
+    },
+    "isFallback": false
+  }
+}

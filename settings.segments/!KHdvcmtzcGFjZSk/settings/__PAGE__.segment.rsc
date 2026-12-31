@@ -1,0 +1,41 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/2t_j_k1uipp8i.js"
+3:I[27423,["$2"],"ThemeProvider"]
+4:I[39756,["$2"],"default"]
+5:I[37457,["$2"],"default"]
+9:"/_next/static/chunks/3163ib-gkwe13.js"
+a:"/_next/static/chunks/3-4zop34d1qgw.js"
+b:I[78955,["$2","$9","$a"],"Brand"]
+c:"WorkspaceNavigation"
+d:I[78955,["$2","$9","$a"],"$c"]
+e:"MobileNavigation"
+f:I[78955,["$2","$9","$a"],"$e"]
+10:I[78955,["$2","$9","$a"],"CurrentSection"]
+11:I[32389,["$2","$9","$a"],"ThemeMenu"]
+1b:"ViewportBoundary"
+1c:I[97367,["$2"],"$1b"]
+1d:"MetadataBoundary"
+1e:I[97367,["$2"],"$1d"]
+1f:"$Sreact.suspense"
+20:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/3dxps1bz8xbsp.css","style"]
+7:X
+15:X
+15:C
+16:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"space-y-8","children":[["$","header",null,{"className":"space-y-2","children":[["$","h1",null,{"className":"text-3xl leading-tight font-bold tracking-tight sm:text-4xl","children":"Настройки"}],["$","p",null,{"className":"max-w-2xl text-sm leading-6 text-muted-foreground sm:text-base","children":"Персональные настройки рабочего пространства."}]]}],["$","div",null,{"data-slot":"card","className":"flex flex-col gap-6 rounded-xl border bg-card py-6 text-card-foreground shadow-sm max-w-3xl","children":["$","div",null,{"data-slot":"card-content","className":"px-6 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-center","children":["$L17","$L18"]}]}]]}],null,"$L19"]}],"p":"$@1a","v":null,"s":"$7"}}]]
+13:[["children",{"s":"settings","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@14","v":"$15","s":"$7"},"c":"$Q16"}]]
+8:[["children",{"s":"(workspace)","h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/3163ib-gkwe13.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/3-4zop34d1qgw.js","async":true}]],["$","div",null,{"className":"min-h-dvh lg:grid lg:grid-cols-[15rem_minmax(0,1fr)]","children":[["$","a",null,{"href":"#main-content","className":"sr-only rounded-md bg-card px-4 py-2 focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50","children":"К содержимому"}],["$","aside",null,{"className":"sticky top-0 hidden h-dvh overflow-y-auto border-r bg-card lg:block","children":[["$","div",null,{"className":"flex h-16 items-center border-b px-6","children":["$","$Lb",null,{}]}],["$","div",null,{"className":"px-3 py-6","children":["$","$Ld",null,{}]}]]}],["$","div",null,{"className":"min-w-0","children":[["$","header",null,{"className":"sticky top-0 z-30 flex h-16 items-center justify-between gap-4 border-b bg-card px-4 sm:px-7 lg:px-9","children":[["$","div",null,{"className":"flex items-center gap-3 lg:hidden","children":[["$","$Lf",null,{}],["$","$Lb",null,{}]]}],["$","div",null,{"className":"hidden lg:block","children":["$","$L10",null,{}]}],["$","$L11",null,{"compact":true}]]}],["$","main",null,{"id":"main-content","tabIndex":-1,"className":"mx-auto max-w-[85rem] scroll-mt-20 px-4 py-8 outline-none sm:px-7 sm:py-10 lg:px-9","children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:children:props:children:props:children:props:notFound:0:1:props:style","children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":"$0:t:t:d:r:props:children:1:props:children:props:children:props:children:props:notFound:0:1:props:children:props:children:1:props:style","children":404}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:children:props:children:props:children:props:notFound:0:1:props:children:props:children:2:props:style","children":["$","h2",null,{"style":"$0:t:t:d:r:props:children:1:props:children:props:children:props:children:props:notFound:0:1:props:children:props:children:2:props:children:props:style","children":"This page could not be found."}]}]]}]}]],[]]}]}]]}]]}]]}],"p":"$@12","v":null,"s":"$7"},"c":"$Q13"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3dxps1bz8xbsp.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/2t_j_k1uipp8i.js","async":true}]],["$","html",null,{"lang":"ru","suppressHydrationWarning":true,"children":["$","body",null,{"children":["$","$L3",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]}]}]]}],"p":"$@6","v":null,"s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Настройки · FlowCRM"}],["$","meta","1",{"name":"description","content":"Рабочее пространство для клиентов, сделок и задач."}],["$","link","2",{"rel":"icon","href":"/favicon.ico?favicon.1tb3dl9ue0c5s.ico","sizes":"32x32","type":"image/x-icon"}],["$","$L20","3",{}]]}]}],null]}],null]}],"p":"$@21","v":null,"s":"$7"}},"u":"$@22","b":"UTLTeJw06gDdcUP4IaA22"}
+23:I[97367,["$2"],"OutletBoundary"]
+17:["$","div",null,{"className":"space-y-1","children":[["$","h2",null,{"className":"font-semibold","children":"Внешний вид"}],["$","p",null,{"className":"text-sm leading-6 text-muted-foreground","children":"Выберите светлую, тёмную или системную тему."}]]}]
+18:["$","$L11",null,{}]
+19:["$","$L23",null,{"children":["$","$1f",null,{"name":"Next.MetadataOutlet","children":"$@24"}]}]
+7:300
+24:null
+22:true
+7:C
+14:"$undefined"
+12:"$undefined"
+6:"$undefined"
+21:"$undefined"
+1a:"$undefined"

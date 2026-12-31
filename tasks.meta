@@ -1,0 +1,38 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(workspace)/layout,_N_T_/(workspace)/tasks/layout,_N_T_/(workspace)/tasks/page,_N_T_/tasks"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/!KHdvcmtzcGFjZSk/tasks/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 96,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/4754a0b840aa0e15da4595c62d260bcb85af07501b7b01a6cb4a33aba217f469/$/tasks",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(workspace)/tasks/page"
+    },
+    "isFallback": false
+  }
+}

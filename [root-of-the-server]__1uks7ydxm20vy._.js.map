@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 0, "column": 38}, "map": {"version":3,"sources":["../../../../src/app/%28workspace%29/settings/page.tsx"],"sourcesContent":["import type { Metadata } from \"next\";\n\nimport { PageHeading } from \"@/components/page-heading\";\nimport { ThemeMenu } from \"@/components/theme-menu\";\nimport { Card, CardContent } from \"@/components/ui/card\";\n\nexport const metadata: Metadata = { title: \"Настройки\" };\n\nexport default function SettingsPage() {\n  return (\n    <div className=\"space-y-8\">\n      <PageHeading title=\"Настройки\" description=\"Персональные настройки рабочего пространства.\" />\n      <Card className=\"max-w-3xl\">\n        <CardContent className=\"flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-center\">\n          <div className=\"space-y-1\">\n            <h2 className=\"font-semibold\">Внешний вид</h2>\n            <p className=\"text-sm leading-6 text-muted-foreground\">\n              Выберите светлую, тёмную или системную тему.\n            </p>\n          </div>\n          <ThemeMenu />\n        </CardContent>\n      </Card>\n    </div>\n  );\n}\n"],"names":["metadata","title","SettingsPage","className","description"],"mappings":"gBAEA,EAAA,EAAA,CAAA,CAAA,OACA,EAAA,EAAA,CAAA,CAAA,OACA,EAAA,EAAA,CAAA,CAAA,wBAIe,SAASE,EACtB,MACE,CAAA,EAAA,EAAA,IAAA,EAAC,MAAA,CAAIC,UAAU,sBACb,CAAA,EAAA,EAAA,GAAA,EAAC,EAAA,CAAW,CAAA,CAACF,MAAM,YAAYG,YAAY,kDAC3C,CAAA,EAAA,EAAA,GAAA,EAAC,EAAA,CAAI,CAAA,CAACD,UAAU,qBACd,CAAA,EAAA,EAAA,IAAA,EAAC,EAAA,CAAW,CAAA,CAACA,UAAU,wFACrB,CAAA,EAAA,EAAA,IAAA,EAAC,MAAA,CAAIA,UAAU,sBACb,CAAA,EAAA,EAAA,GAAA,EAAC,KAAA,CAAGA,UAAU,yBAAgB,gBAC9B,CAAA,EAAA,EAAA,GAAA,EAAC,IAAA,CAAEA,UAAU,mDAA0C,oDAIzD,CAAA,EAAA,EAAA,GAAA,EAAC,EAAA,SAAS,CAAA,CAAA,UAKpB,eAnBkC,CAAEF,MAAO,WAAY"}},
+    {"offset": {"line": 0, "column": 747}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 771}, "map": {"version":3,"sources":["../../../../src/app/favicon.ico.mjs%20%28structured%20image%20object%29"],"sourcesContent":["import src from \"IMAGE\";\nexport default { src, width: 32, height: 32 }\n"],"names":["src","width","height"],"mappings":"MACe,CAAEA,IADjB,AACiBA,EADjB,CAAA,CAAA,OACiBA,OAAG,CAAEC,MAAO,GAAIC,OAAQ,EAAG"}},
+    {"offset": {"line": 0, "column": 842}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 849}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 993}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 1000}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 1027}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 1034}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 1133}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

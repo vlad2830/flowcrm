@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 0, "column": 39}, "map": {"version":3,"sources":["../../../../src/app/%28workspace%29/deals/page.tsx"],"sourcesContent":["import { BriefcaseBusiness } from \"lucide-react\";\nimport type { Metadata } from \"next\";\n\nimport { EmptyState } from \"@/components/empty-state\";\nimport { PageHeading } from \"@/components/page-heading\";\n\nexport const metadata: Metadata = { title: \"Сделки\" };\n\nexport default function DealsPage() {\n  return (\n    <div className=\"space-y-8\">\n      <PageHeading title=\"Сделки\" description=\"Сделки с клиентами и этапы продаж.\" />\n      <EmptyState\n        icon={BriefcaseBusiness}\n        title=\"Пока нет сделок\"\n        description=\"Здесь будут видны сделки и их текущие этапы.\"\n      />\n    </div>\n  );\n}\n"],"names":["metadata","title","DealsPage","className","description","icon"],"mappings":"gBAAA,EAAA,EAAA,CAAA,CAAA,OAGA,EAAA,EAAA,CAAA,CAAA,OACA,EAAA,EAAA,CAAA,CAAA,wBAIe,SAASE,EACtB,MACE,CAAA,EAAA,EAAA,IAAA,EAAC,MAAA,CAAIC,UAAU,sBACb,CAAA,EAAA,EAAA,GAAA,EAAC,EAAA,CAAW,CAAA,CAACF,MAAM,SAASG,YAAY,uCACxC,CAAA,EAAA,EAAA,GAAA,EAAC,EAAA,CAAU,CAAA,CACTC,KAAM,EAAA,CAAiB,CACvBJ,MAAM,kBACNG,YAAY,mDAIpB,eAbkC,CAAEH,MAAO,QAAS"}},
+    {"offset": {"line": 0, "column": 404}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 428}, "map": {"version":3,"sources":["../../../../src/app/favicon.ico.mjs%20%28structured%20image%20object%29"],"sourcesContent":["import src from \"IMAGE\";\nexport default { src, width: 32, height: 32 }\n"],"names":["src","width","height"],"mappings":"MACe,CAAEA,IADjB,AACiBA,EADjB,CAAA,CAAA,OACiBA,OAAG,CAAEC,MAAO,GAAIC,OAAQ,EAAG"}},
+    {"offset": {"line": 0, "column": 499}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 506}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 650}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 657}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 685}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 692}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 791}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

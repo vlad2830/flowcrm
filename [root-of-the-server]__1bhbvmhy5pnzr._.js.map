@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 0, "column": 39}, "map": {"version":3,"sources":["../../../../src/app/%28workspace%29/tasks/page.tsx"],"sourcesContent":["import { ListChecks } from \"lucide-react\";\nimport type { Metadata } from \"next\";\n\nimport { EmptyState } from \"@/components/empty-state\";\nimport { PageHeading } from \"@/components/page-heading\";\n\nexport const metadata: Metadata = { title: \"Задачи\" };\n\nexport default function TasksPage() {\n  return (\n    <div className=\"space-y-8\">\n      <PageHeading title=\"Задачи\" description=\"Дела, сроки и напоминания по работе с клиентами.\" />\n      <EmptyState\n        icon={ListChecks}\n        title=\"Пока нет задач\"\n        description=\"Здесь будут видны запланированные задачи.\"\n      />\n    </div>\n  );\n}\n"],"names":["metadata","title","TasksPage","className","description","icon"],"mappings":"gBAAA,EAAA,EAAA,CAAA,CAAA,OAGA,EAAA,EAAA,CAAA,CAAA,OACA,EAAA,EAAA,CAAA,CAAA,wBAIe,SAASE,EACtB,MACE,CAAA,EAAA,EAAA,IAAA,EAAC,MAAA,CAAIC,UAAU,sBACb,CAAA,EAAA,EAAA,GAAA,EAAC,EAAA,CAAW,CAAA,CAACF,MAAM,SAASG,YAAY,qDACxC,CAAA,EAAA,EAAA,GAAA,EAAC,EAAA,CAAU,CAAA,CACTC,KAAM,EAAA,CAAU,CAChBJ,MAAM,iBACNG,YAAY,gDAIpB,eAbkC,CAAEH,MAAO,QAAS"}},
+    {"offset": {"line": 0, "column": 414}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 438}, "map": {"version":3,"sources":["../../../../src/app/favicon.ico.mjs%20%28structured%20image%20object%29"],"sourcesContent":["import src from \"IMAGE\";\nexport default { src, width: 32, height: 32 }\n"],"names":["src","width","height"],"mappings":"MACe,CAAEA,IADjB,AACiBA,EADjB,CAAA,CAAA,OACiBA,OAAG,CAAEC,MAAO,GAAIC,OAAQ,EAAG"}},
+    {"offset": {"line": 0, "column": 509}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 516}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 660}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 667}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 695}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 702}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 801}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}
